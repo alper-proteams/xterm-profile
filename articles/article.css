@@ -21,8 +21,12 @@
   font-size: clamp(1.0625rem, 1.45vw, 1.1875rem);
 }
 
-.article .case-copy p {
+.article .case-copy p,
+.article-video {
   max-width: 62ch;
+}
+
+.article .case-copy p {
   color: var(--ink);
 }
 
@@ -43,7 +47,8 @@
 }
 
 .article-video {
-  margin-top: 1.5em;
+  width: 100%;
+  margin: 1.5em 0 0;
 }
 
 .article-video iframe {
