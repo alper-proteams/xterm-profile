@@ -53,11 +53,17 @@
           "isPartOf": {
             "@id": "https://alpersemerci.com/#website"
           },
-          "dateModified": "2026-11-20",
+          "dateModified": "2026-12-13",
           "mainEntity": {
             "@id": "https://alpersemerci.com/#person"
           },
           "hasPart": [
+            {
+              "@type": "Article",
+              "@id": "https://alpersemerci.com/articles/a-business-idea-i-hope-nobody-pursues/#article",
+              "headline": "A Business Idea I Hope Nobody Pursues",
+              "url": "https://alpersemerci.com/articles/a-business-idea-i-hope-nobody-pursues/"
+            },
             {
               "@type": "Article",
               "@id": "https://alpersemerci.com/case-studies/reliable-enterprise-ai-search/#article",
@@ -567,6 +573,16 @@
       transition: border-color 0.25s ease;
     }
 
+    #articles {
+      min-height: 0;
+    }
+
+    #articles .writing-item:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: 0;
+    }
+
     .writing-meta {
       font-size: 0.78rem !important;
       text-transform: uppercase;
@@ -763,6 +779,7 @@
           <a href="#about">About</a>
           <a href="#profile">Profile</a>
           <a href="#case-studies">Case studies</a>
+          <a href="#articles">Articles</a>
           <a href="#writing">Writing</a>
           <a href="#experience">Experience</a>
           <a href="#contact">Contact</a>
@@ -895,6 +912,19 @@
             />
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="articles" aria-labelledby="articles-heading">
+      <h2 class="section-label" id="articles-heading">Articles</h2>
+      <div class="section-content">
+        <article class="writing-item">
+          <p class="writing-meta"><time datetime="2026-12-13">December 13, 2026</time> · 1 min read</p>
+          <h3>
+            <a href="articles/a-business-idea-i-hope-nobody-pursues/">A Business Idea I Hope Nobody Pursues</a>
+          </h3>
+          <p>How much would an advertiser pay for the last sentence of a ChatGPT answer?</p>
+        </article>
       </div>
     </section>
 

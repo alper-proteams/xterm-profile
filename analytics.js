@@ -101,7 +101,7 @@
   }
 
   function privacyUrl() {
-    if (window.location.pathname.indexOf("/case-studies/") !== -1) {
+    if (/\/(case-studies|articles)\//.test(window.location.pathname)) {
       return "../../privacy/";
     }
 

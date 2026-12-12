@@ -1,0 +1,58 @@
+.article {
+  display: grid;
+  grid-template-columns: 42% 1fr;
+}
+
+.article header {
+  padding: var(--pad);
+  border-right: 1px solid var(--line);
+}
+
+.article h1 {
+  font-family: "Sora", sans-serif;
+  font-size: clamp(2.5rem, 4.7vw, 4rem);
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.article .case-copy {
+  padding-block: var(--pad);
+  font-size: clamp(1.0625rem, 1.45vw, 1.1875rem);
+}
+
+.article .case-copy p {
+  max-width: 62ch;
+  color: var(--ink);
+}
+
+.article .case-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.article blockquote {
+  margin: 1.25em 0;
+  padding-left: 1em;
+  border-left: 3px solid var(--accent);
+  font-size: 1.2em;
+  line-height: 1.4;
+}
+
+.article a {
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 900px), print {
+  .article {
+    grid-template-columns: 1fr;
+  }
+
+  .article header {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .article h1 {
+    font-size: clamp(2rem, 8vw, 3.5rem);
+  }
+}

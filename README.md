@@ -1,6 +1,6 @@
 # Personal Portfolio Site
 
-Minimal, single-page personal portfolio for **Alper Semerci**.
+Minimal personal portfolio for **Alper Semerci**.
 
 ## Overview
 
@@ -8,7 +8,7 @@ This project is a static HTML/CSS/JS portfolio focused on a clean editorial layo
 
 ## Features
 
-- Minimal one-page layout
+- Single-page portfolio with links to articles and case studies
 - Light and dark theme support
   - Toggle button in the top bar
   - Theme preference saved in `localStorage`
@@ -31,7 +31,9 @@ This project is a static HTML/CSS/JS portfolio focused on a clean editorial layo
 
 ## Project Structure
 
-- `index.html`: Entire site (HTML, CSS, JS in one file)
+- `index.html`: Portfolio homepage and article list (`#articles`)
+- `articles/<slug>/index.html`: Individual articles, using the shared case study styles and theme script
+- `articles/article.css`: Responsive article layout
 - `case-studies/reliable-enterprise-ai-search/index.html`: Enterprise AI search case study
 - `case-studies/ai-media-discovery/index.html`: Lifebox media discovery case study
 - `case-studies/ai-agent-delivery-team/index.html`: AI agent delivery team case study, with its images and share image (`og.jpg`) in the same folder
@@ -47,9 +49,7 @@ This project is a static HTML/CSS/JS portfolio focused on a clean editorial layo
 
 No build step is required.
 
-1. Open directly in your browser:
-   - macOS: `open /Users/alper/Dev/GitLabProjects/personal-site/index.html`
-2. Or serve with a local static server if preferred.
+Run `python3 -m http.server 8000` from the repository root and visit `http://localhost:8000/`.
 
 ## Customize
 
