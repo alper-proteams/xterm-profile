@@ -42,6 +42,30 @@
   text-underline-offset: 3px;
 }
 
+.article-video {
+  margin-top: 1.5em;
+}
+
+.article-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 200px;
+  border: 0;
+}
+
+.article-video figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+@media print {
+  .article-video iframe {
+    display: none;
+  }
+}
+
 @media (max-width: 900px), print {
   .article {
     grid-template-columns: 1fr;
